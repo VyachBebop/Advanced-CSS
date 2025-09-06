@@ -1,0 +1,117 @@
+body{
+    margin: 0%;
+    background-color: rgb(206, 239, 243);
+    }
+.container{
+    width: 1300px;
+    height: 740px;
+    margin: auto;
+    background-color: white
+}
+.header{
+    background-color: rgb(146, 49, 88);
+    height: 120px;
+}
+.header-text{
+    margin: 0;
+    padding-left: 60px;
+    padding-top: 40px;
+    font-size: 30px;
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+    font-style: unset;
+}
+.menu{
+    background-color: rgb(110, 18, 55);
+    height: 80px;
+}
+.menu-text{
+    padding-left: 60px;
+    padding-top: 25px;
+    font-size: 30px;
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+    font-style: unset;
+}
+
+.aside1{
+    background-color: rgb(182, 91, 128);
+    height: 100px;
+    width: 300px;
+    /* float: left; */
+}
+.aside-1-text{
+    padding-left: 60px;
+    padding-top: 25px;
+    font-size: 30px;
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+    font-style: unset;
+}
+.aside2{
+    background-color: rgb(182, 91, 128);
+    height: 180px;
+    width: 300px;
+    /* float: left; */
+}
+.aside-2-text{
+    padding-left: 60px;
+    padding-top: 25px;
+    font-size: 30px;
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+    font-style: unset;
+}
+.main-content{
+    background-color: rgb(182, 91, 128);
+    height: 400px;
+    width: 980px;
+    float: right; 
+    margin-top: 16px;
+}
+.main-text{
+    padding-left: 60px;
+    padding-top: 25px;
+    font-size: 30px;
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+    font-style: unset;
+}
+.section1{
+    background-color: rgb(219, 146, 175);
+    margin-left: 60px;
+    margin-right: 60px;
+    padding: 30px;
+}
+.setcion1-text{
+    font-size: 30px;
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+    font-style: unset;
+}
+.section2{
+    background-color: rgb(219, 146, 175);
+    margin-left: 60px;
+    margin-right: 60px;
+    margin-top: 20px;
+    padding: 30px;
+}
+.section2-text{
+    font-size: 30px;
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+    font-style: unset;
+}
+.footer{
+    background-color: rgb(110, 18, 55);
+    margin-top: 132px;
+    height: 80px;
+}
+.footer-text{
+    padding-left: 60px;
+    padding-top: 25px;
+    font-size: 30px;
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+    font-style: unset;
+}
